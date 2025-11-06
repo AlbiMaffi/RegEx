@@ -10,7 +10,10 @@ namespace tpsit
     {
         static void Main(string[] args)
         {
-            EsprReg Cerca = new EsprReg("((1[0-9]{2}|2[0-4][0-9]|25[0-5])\\.){3}(1[0-9]{2}|2[0-4][0-9]|25[0-5])");
+            Console.WriteLine("inserisci l'espressione regolare");
+            string Exp = Console.ReadLine();
+            EsprReg Cerca = new EsprReg(Exp);
+            Console.WriteLine("inserisci l'input");
             string input = Console.ReadLine();
             Cerca.Controlla(input);
             Console.ReadKey();
